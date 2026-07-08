@@ -1,0 +1,45 @@
+.dropzone {
+  border: 2px dashed var(--line);
+  border-radius: 12px;
+  padding: 60px 20px;
+  text-align: center;
+  background: var(--card);
+  transition:
+    border-color 120ms ease,
+    background 120ms ease;
+  cursor: pointer;
+}
+.dropzone:hover {
+  border-color: var(--muted);
+}
+.dragging {
+  border-color: var(--accent);
+  background: #f0fdfa;
+}
+.title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.hidden {
+  display: none;
+}
+.error {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: var(--bad-bg);
+  border: 1px solid var(--bad-border);
+  color: var(--bad);
+  border-radius: 6px;
+  font-size: 13px;
+}
+.loading {
+  margin-top: 12px;
+  color: var(--muted);
+  font-style: italic;
+}

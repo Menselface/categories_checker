@@ -1,0 +1,41 @@
+.empty {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+.emptyInner {
+  width: 100%;
+  max-width: 520px;
+}
+.title {
+  margin: 0 0 4px;
+  font-size: 22px;
+  font-weight: 600;
+}
+.sub {
+  margin: 0 0 24px;
+  color: var(--muted);
+}
+.main {
+  padding: 16px 20px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.section {
+  margin-top: 24px;
+}
+.section h2 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.detachedHint {
+  color: var(--muted);
+  font-style: italic;
+  margin: 0 0 8px;
+}
